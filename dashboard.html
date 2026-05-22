@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+        <a href="login.html">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <p class="sidebar-title">Analytics</p>
+      <nav class="sidebar-nav">
+        <a href="#overview" class="active">📈 Overview</a>
+        <a href="#smartphone">📱 Smartphone</a>
+        <a href="#internet">🌐 Internet</a>
+        <a href="#ai-tools">🤖 AI Tools</a>
+        <a href="#literacy">📚 Literacy</a>
+        <a href="analysis.html">⚖️ Full Analysis</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+      <div class="dashboard-header" id="overview">
+        <h1>Research Analytics Dashboard</h1>
+        <p style="color:var(--text-muted);font-size:0.9rem;">Comparative visualizations from admin-uploaded CSV dataset</p>
+      </div>
+
+      <div id="dashboard-empty" class="empty-state card" style="display:none;">
+        <p><strong>No dataset available.</strong></p>
+        <p>Please upload dataset via <a href="login.html">Admin Panel</a> (CSV export from Google Sheets).</p>
+      </div>
+
+      <div id="dashboard-charts">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="filter-country">Country</label>
+          <select id="filter-country">
+            <option value="all">All Countries</option>
+            <option value="lk">Sri Lanka</option>
+            <option value="sg">Singapore</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-gender">Gender</label>
+          <select id="filter-gender">
+            <option value="all">All</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-age">Age Group</label>
+          <select id="filter-age">
+            <option value="all">All Ages</option>
+            <option value="18-20">18–20</option>
+            <option value="21-23">21–23</option>
+            <option value="24-25">24–25</option>
+          </select>
+        </div>
+        <p class="filter-note">Filters apply to the uploaded dataset stored in this browser.</p>
+      </div>
+
+      <div class="chart-grid">
+        <div class="chart-card full-width">
+          <h3>Country Comparison — Key Metrics</h3>
+          <div class="chart-wrapper tall">
+            <canvas id="chart-country-comparison"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card" id="smartphone">
+          <h3>Smartphone Usage</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-smartphone"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card" id="internet">
+          <h3>Internet Access</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-internet"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card" id="ai-tools">
+          <h3>AI Tool Usage</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-ai-tools"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card" id="literacy">
+          <h3>Digital Literacy</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-literacy"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card full-width">
+          <h3>Digital Adoption Trend (Line Chart)</h3>
+          <div class="chart-wrapper tall">
+            <canvas id="chart-trend"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3>Device Ownership — Sri Lanka</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-device-sl"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3>Device Ownership — Singapore</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-device-sg"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card full-width">
+          <h3>Online Activities Comparison</h3>
+          <div class="chart-wrapper tall">
+            <canvas id="chart-activities"></canvas>
+          </div>
+        </div>
+      </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

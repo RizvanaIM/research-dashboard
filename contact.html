@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+        <a href="login.html">Admin</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>Get in touch with the research team for questions about the study, survey, or dashboard.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid mb-32">
+        <div class="card profile-card">
+          <div class="profile-avatar">👨‍🎓</div>
+          <div>
+            <h3>Research Student</h3>
+            <p class="role">Lead Researcher — BSc (Hons) Software Engineering</p>
+            <p class="card-text">Department of Computer Science &amp; Engineering<br>University Research Project — 2025</p>
+            <p class="card-text mt-32"><strong>Email:</strong> researcher@university.edu.lk</p>
+          </div>
+        </div>
+        <div class="card profile-card">
+          <div class="profile-avatar">👩‍🏫</div>
+          <div>
+            <h3>Project Supervisor</h3>
+            <p class="role">Senior Lecturer — Software Engineering</p>
+            <p class="card-text">Academic supervision for final year research project<br>Digital adoption &amp; comparative studies</p>
+            <p class="card-text mt-32"><strong>Email:</strong> supervisor@university.edu.lk</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h2 class="card-title">Send a Message</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Your question or feedback..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div id="form-alert" class="alert alert-success" role="status"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">Connect</h2>
+          <p class="card-text mb-24">Follow the project or reach out through academic channels. Icons are static placeholders.</p>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn" title="LinkedIn">in</a>
+            <a href="#" aria-label="Email" title="Email">✉</a>
+            <a href="#" aria-label="University" title="University">🎓</a>
+            <a href="#" aria-label="Research" title="Research">📄</a>
+          </div>
+          <div class="mt-32">
+            <h3 class="card-title">Institution</h3>
+            <p class="card-text">
+              Faculty of Computing<br>
+              Final Year Research — Software Engineering<br>
+              Sri Lanka
+            </p>
+          </div>
+          <div class="mt-32">
+            <h3 class="card-title">Quick Links</h3>
+            <p class="card-text">
+              <a href="survey.html">Take the Survey</a> ·
+              <a href="dashboard.html">View Dashboard</a> ·
+              <a href="about.html">About Research</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="survey.html">Survey</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

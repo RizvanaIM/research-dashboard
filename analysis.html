@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html" class="active">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+        <a href="login.html">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Comparative Analysis</h1>
+      <p>Side-by-side comparison generated from the admin-uploaded survey dataset.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div id="analysis-empty" class="empty-state card" style="display:none;">
+        <p><strong>No dataset available.</strong></p>
+        <p>Please upload dataset via <a href="login.html">Admin Panel</a> before viewing analysis.</p>
+      </div>
+
+      <div id="analysis-content">
+      <div class="comparison-hero">
+        <div class="card country-card">
+          <div class="flag">🇱🇰</div>
+          <h2>Sri Lanka</h2>
+          <div class="metric" id="metric-lk">—</div>
+          <div class="metric-label">Overall Digital Adoption Score</div>
+        </div>
+        <div class="card country-card">
+          <div class="flag">🇸🇬</div>
+          <h2>Singapore</h2>
+          <div class="metric" id="metric-sg">—</div>
+          <div class="metric-label">Overall Digital Adoption Score</div>
+        </div>
+      </div>
+
+      <h2 class="section-title mb-24">Detailed Comparison Table</h2>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Indicator</th>
+              <th>Sri Lanka (%)</th>
+              <th>Singapore (%)</th>
+              <th>Gap</th>
+            </tr>
+          </thead>
+          <tbody id="comparison-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2 mb-32">
+        <div class="card">
+          <h3 class="card-title">🇸🇬 Singapore — Highlights</h3>
+          <ul id="summary-sg" style="list-style:disc;padding-left:20px;color:var(--text-muted);font-size:0.9rem;"></ul>
+        </div>
+        <div class="card">
+          <h3 class="card-title">🇱🇰 Sri Lanka — Highlights</h3>
+          <ul id="summary-lk" style="list-style:disc;padding-left:20px;color:var(--text-muted);font-size:0.9rem;"></ul>
+        </div>
+      </div>
+
+      <div class="insight-list">
+        <h3>Key Research Insights</h3>
+        <ul id="insight-list"></ul>
+      </div>
+
+      <p class="text-center mt-32">
+        <a href="recommendation.html" class="btn btn-primary">View Recommendations →</a>
+      </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/analysis-page.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

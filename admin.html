@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+        <a href="login.html" class="active">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px;">
+        <div>
+          <h1>Dataset Management</h1>
+          <p>Upload CSV exported from Google Sheets. This dataset powers the Dashboard, Analysis, and Recommendations pages.</p>
+        </div>
+        <button type="button" id="logout-btn" class="btn btn-outline btn-sm">Logout</button>
+      </div>
+      <div class="pipeline-banner mt-32">
+        <span>📋 Google Form</span> → <span>📊 Google Sheets</span> → <span>📁 CSV Upload</span> → <span>📈 Dashboard</span> → <span>💡 Recommendations</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="admin-layout">
+        <div>
+          <div class="card mb-24">
+            <h2 class="card-title">Survey Responses</h2>
+            <p class="card-text mb-24">Records from your uploaded CSV file (stored in browser localStorage).</p>
+            <p id="admin-empty-msg" class="empty-state" style="display:none;">No dataset uploaded yet. Use the import panel to upload a CSV file.</p>
+            <div class="admin-table-wrap">
+              <table class="data-table">
+                <thead id="admin-table-head">
+                  <tr>
+                    <th>—</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card mb-24">
+            <h3 class="card-title">Dataset Summary</h3>
+            <div class="admin-stats">
+              <div class="admin-stat-item"><span>Total Records</span><span id="stat-total">—</span></div>
+              <div class="admin-stat-item"><span>Sri Lanka</span><span id="stat-lk">—</span></div>
+              <div class="admin-stat-item"><span>Singapore</span><span id="stat-sg">—</span></div>
+              <div class="admin-stat-item"><span>Last Updated</span><span id="stat-updated">—</span></div>
+              <div class="admin-stat-item"><span>Source File</span><span id="stat-source">Not uploaded</span></div>
+            </div>
+          </div>
+
+          <div class="card mb-24">
+            <h3 class="card-title">Import CSV from Google Sheets</h3>
+            <p class="card-text mb-24">In Google Sheets: File → Download → Comma Separated Values (.csv)</p>
+            <div class="upload-zone" id="upload-zone">
+              <div class="upload-icon">📁</div>
+              <p><strong>Click or drag CSV file here</strong></p>
+              <p>Required columns: country, smartphone, internet, ai_tools, digital_literacy</p>
+            </div>
+            <input type="file" id="file-input" accept=".csv" hidden>
+            <p id="upload-feedback" class="card-text mt-32" style="font-size:0.85rem;"></p>
+            <button type="button" class="btn btn-primary btn-block mt-32" onclick="document.getElementById('file-input').click()">
+              Browse CSV File
+            </button>
+            <button type="button" id="clear-data-btn" class="btn btn-outline btn-block mt-32">
+              Clear Dataset
+            </button>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Sample Data</h3>
+            <p class="card-text">Use <code>sample-survey-data.csv</code> in the project folder to test the pipeline.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html">Recommendations</a>
+        <a href="login.html">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge">Final Year Research Project</span>
+          <h1>Bridging the Technological Gap: A Comparative Study of Digital Adoption Between Sri Lankan and Singaporean Youth</h1>
+          <p class="hero-desc">
+            This research explores how young people aged 18–25 in Sri Lanka and Singapore engage with digital technologies,
+            including smartphones, internet access, AI tools, and digital literacy. The dashboard presents survey insights
+            and cross-country comparisons to support evidence-based recommendations.
+          </p>
+          <div class="hero-actions">
+            <a href="dashboard.html" class="btn btn-primary">View Dashboard</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-example-placeholder/viewform" target="_blank" rel="noopener" class="btn btn-outline">Take Survey</a>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <span class="illus-icon">🌐📱</span>
+          <p><strong>Youth &amp; Technology</strong><br>Comparative digital adoption study<br>Sri Lanka ↔ Singapore</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Survey Overview</h2>
+      <p id="stats-note" class="section-subtitle text-center" style="margin-left:auto;margin-right:auto;">Key response statistics from the uploaded research dataset.</p>
+      <div class="pipeline-banner text-center mb-24" style="max-width:720px;margin-left:auto;margin-right:auto;">
+        <span>📋 Google Form</span> → <span>📊 Google Sheets</span> → <span>📁 Admin CSV</span> → <span>📈 Dashboard</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="card stat-card">
+          <div class="stat-icon">📋</div>
+          <div class="stat-value" id="stat-total-home">—</div>
+          <div class="stat-label">Total Responses</div>
+        </div>
+        <div class="card stat-card">
+          <div class="stat-icon">🇱🇰</div>
+          <div class="stat-value" id="stat-lk-home">—</div>
+          <div class="stat-label">Sri Lanka Responses</div>
+        </div>
+        <div class="card stat-card">
+          <div class="stat-icon">🇸🇬</div>
+          <div class="stat-value" id="stat-sg-home">—</div>
+          <div class="stat-label">Singapore Responses</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <h2 class="section-title">Research Highlights</h2>
+      <p class="section-subtitle">Explore the key areas covered in this comparative study.</p>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3 class="card-title">📱 Smartphone &amp; Internet</h3>
+          <p class="card-text">Compare daily device usage and reliable internet access between youth in both countries.</p>
+          <a href="dashboard.html" class="btn btn-sm btn-outline mt-32">View Charts →</a>
+        </div>
+        <div class="card">
+          <h3 class="card-title">🤖 AI &amp; Digital Literacy</h3>
+          <p class="card-text">Analyze adoption of AI tools and self-reported digital literacy skills across regions.</p>
+          <a href="analysis.html" class="btn btn-sm btn-outline mt-32">See Analysis →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

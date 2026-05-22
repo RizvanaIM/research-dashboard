@@ -1,0 +1,13 @@
+id,country,age,gender,smartphone,internet,ai_tools,digital_literacy,device,e_learning,online_safety,content_creation,date
+R001,Sri Lanka,22,Female,Daily,Moderate,Sometimes,3,Smartphone Only,Sometimes,Moderate,Low,2025-03-12
+R002,Singapore,20,Male,Daily,Excellent,Weekly,4,Smartphone + Laptop,Often,High,Good,2025-03-14
+R003,Sri Lanka,24,Male,Daily,Limited,Rarely,2,Smartphone Only,Rarely,Low,Low,2025-03-15
+R004,Singapore,23,Female,Daily,Excellent,Weekly,5,Smartphone + Laptop,Weekly,High,Good,2025-03-18
+R005,Sri Lanka,19,Female,Daily,Moderate,Never,2,Shared Device,Rarely,Moderate,Low,2025-03-20
+R006,Singapore,21,Male,Daily,Excellent,Weekly,4,Smartphone + Laptop,Often,High,Moderate,2025-03-22
+R007,Sri Lanka,25,Male,Weekly,Moderate,Sometimes,3,Smartphone Only,Sometimes,Moderate,Moderate,2025-03-25
+R008,Singapore,18,Female,Daily,Excellent,Daily,5,Smartphone + Laptop,Weekly,Excellent,High,2025-03-28
+R009,Sri Lanka,21,Female,Daily,Good,Sometimes,3,Smartphone Only,Sometimes,Moderate,Low,2025-04-02
+R010,Singapore,22,Male,Daily,Excellent,Weekly,4,Smartphone + Laptop,Often,High,Good,2025-04-05
+R011,Sri Lanka,23,Male,Daily,Moderate,Rarely,2,Smartphone Only,Rarely,Low,Low,2025-04-08
+R012,Singapore,24,Female,Daily,Excellent,Often,5,Smartphone + Laptop,Weekly,Excellent,High,2025-04-10

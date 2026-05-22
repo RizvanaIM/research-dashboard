@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommendations | Youth Digital Adoption Research</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <span class="brand-icon">📊</span>
+        <span>Digital Adoption Research</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="survey.html">Survey</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="recommendation.html" class="active">Recommendations</a>
+        <a href="login.html">Admin</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Recommendations</h1>
+      <p>Rule-based suggestions generated from uploaded survey metrics (no live AI backend).</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div id="rec-empty" class="empty-state card" style="display:none;">
+        <p><strong>No dataset available.</strong></p>
+        <p>Please upload dataset via <a href="login.html">Admin Panel</a> to generate recommendations.</p>
+      </div>
+
+      <div id="rec-content">
+        <div class="ai-badge">
+          <span>✨</span>
+          <span>Rule-Based Engine — thresholds applied to internet, AI, and literacy scores from your CSV</span>
+        </div>
+        <div id="rec-dynamic"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 Digital Adoption Research Project — Software Engineering, Final Year</p>
+      <div class="footer-links">
+        <a href="analysis.html">Analysis</a>
+        <a href="survey.html">Take Survey</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/recommendations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
